@@ -1,0 +1,23 @@
+{
+  "name": "multi-vendor-oidc-agent-broker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-vendor OIDC-for-Agents identity broker mapping user permissions consistently across heterogeneous MCP servers.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}
