@@ -1,5 +1,7 @@
 # Multi-Vendor OIDC-for-Agents Identity Broker
 
+[![CI](https://github.com/nazaa-arch/multi-vendor-oidc-agent-broker/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/multi-vendor-oidc-agent-broker/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A zero-dependency Python identity broker and TypeScript / Next.js interactive console that normalizes heterogeneous OIDC-for-Agents vendor tokens (**Okta**, **Microsoft Entra ID**, **Keycloak**, **Auth0**) into a canonical permission model and exchanges them into **least-privilege, short-lived tokens for external MCP servers**.
 
 Built to address the fragmentation highlighted across 32 AI agent security implementations evaluated by the OpenID Foundation & Gartner: instead of wiring custom auth dialects and over-privileged user tokens into every MCP server, agents present their upstream IdP token to a single broker that enforces delegation depth, clearance, tenant isolation, and RFC 8693 `act` chains.
