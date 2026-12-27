@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "multi-vendor-oidc-agent-broker"
-version = "0.1.0"
+version = "1.0.0"
 description = "Multi-vendor OIDC-for-Agents identity broker mapping user permissions consistently across heterogeneous MCP servers."
 readme = "README.md"
 license = { text = "MIT" }

@@ -1,6 +1,6 @@
 {
   "name": "multi-vendor-oidc-agent-broker",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Multi-vendor OIDC-for-Agents identity broker mapping user permissions consistently across heterogeneous MCP servers.",
   "scripts": {
